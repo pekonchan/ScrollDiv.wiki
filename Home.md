@@ -1,3 +1,3 @@
 Welcome to the ScrollDiv wiki!
 
-- [Change Log](Change Log)
+- [Change Log](https://github.com/pekonchan/ScrollDiv/wiki/Change-Log)
