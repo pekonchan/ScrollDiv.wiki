@@ -1,4 +1,11 @@
-# v1.0.5
+# v1.2.4
+- 新增prop属性：`scroll`，支持用作为滚动容器绑定滚动事件监听,函数的第一个形参是表示触发事件的`event`对象
+- 新增method方法：`scrollTo`，可以指定滚动容器滚到指定位置
+具体请看[说明](https://github.com/pekonchan/ScrollDiv/blob/master/lang/readme_cn.md)
+
+---
+
+# v1.1.4
 ### 重要更新
 1. 当采用自定义滚动条时，由于渲染出了两层结构，之前是只对里层的`div.scroll-div-view`直接赋值，导致当设定`width="100%"`或`height: 100%`时，外层父元素`div.scroll-div`没有设置宽高，就没有参考的百分比基准，导致滚动容器的宽高设置不如预期。现已改正过来，鉴于要实现这点，做了一些重要的调整：
     - 最外层元素`div.scroll-div`去掉`display: inline-block`样式，变回一个块状元素
