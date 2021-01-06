@@ -3,7 +3,6 @@
 - 新增method方法：`scrollTo`，可以指定滚动容器滚到指定位置
 具体请看[说明](https://github.com/pekonchan/ScrollDiv/blob/master/lang/readme_cn.md)
 
----
 
 # v1.1.4
 ### 重要更新
